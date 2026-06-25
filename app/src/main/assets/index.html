@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>PyQuest | Learn Python Programming</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Unified Status Banner -->
+    <header class="status-bar">
+        <div class="status-logo">
+            <i class="fab fa-python"></i> PyQuest
+        </div>
+        <div class="status-stats-row">
+            <div class="stat" title="Consecutive Day Streak"><i class="fas fa-fire"></i> <span id="stat-streak">0</span></div>
+            <div class="stat" title="XP Points"><i class="fas fa-star"></i> <span id="stat-xp">0</span></div>
+            <div class="stat" title="Coins"><i class="fas fa-coins"></i> <span id="stat-coins">0</span></div>
+        </div>
+    </header>
+
+    <!-- Character Mascot Guide Board (Always visible on main views for continuous feedback) -->
+    <div class="mascot-guide-banner" id="mascot-guide-card">
+        <div class="pythor-mascot" id="pythor-guide">🐍</div>
+        <div class="mascot-dialog-bubble" id="mascot-bubble">
+            Welcome to PyQuest! Ready to learn Python? Let's start the first level!
+        </div>
+    </div>
+
+    <!-- Main Dynamic Screen Panels -->
+    <main id="app-container">
+        
+        <!-- Screen 1: Home Map Hub (Duolingo Style) -->
+        <section id="screen-home" class="screen active">
+            <div class="map-container" id="lesson-map">
+                <!-- Lesson nodes and connector segments injected dynamically -->
+            </div>
+        </section>
+
+        <!-- Screen 2: Interactive Lesson View -->
+        <section id="screen-lesson" class="screen">
+            <div class="glass-card">
+                <div class="game-play-header">
+                    <button class="btn-back" title="Go Back"><i class="fas fa-arrow-left"></i></button>
+                    <h2 id="lesson-title">Lesson Title</h2>
+                </div>
+                
+                <!-- Injected lesson explanation, quiz, and editor dynamically -->
+                <div id="lesson-content"></div>
+                
+                <!-- Feedback responses -->
+                <div id="lesson-feedback"></div>
+                
+                <!-- Submission action button -->
+                <button id="btn-check-answer" class="btn-primary" style="width: 100%; margin-top: 15px;">
+                    <i class="fas fa-check-circle"></i> Check Answer & Quiz
+                </button>
+            </div>
+        </section>
+
+        <!-- Screen 3: Gamified Mini-Games Hub -->
+        <section id="screen-games" class="screen">
+            <h2>Mini-Games</h2>
+            <div class="game-grid">
+                <!-- Mini game card slots rendered dynamically -->
+            </div>
+        </section>
+
+        <!-- Screen 4: User Profile & Competitors Leaderboard -->
+        <section id="screen-profile" class="screen">
+            <div class="profile-card glass-card">
+                <div class="avatar-circle">🐍</div>
+                <h2 id="user-level-name">Python Novice</h2>
+                
+                <!-- XP Level Bar gauge -->
+                <div class="progress-bar-container">
+                    <div id="xp-progress-fill"></div>
+                </div>
+                <div class="xp-label-row">
+                    <span>Level <span id="profile-level">1</span></span>
+                    <span id="xp-progress-text">0 / 150 XP</span>
+                </div>
+
+                <!-- Daily claim action -->
+                <button class="btn-claim-daily" id="btn-claim-daily">🎁 Claim Daily Reward!</button>
+
+                <!-- Competitors leaderboard -->
+                <h3 class="leaderboard-title"><i class="fas fa-users-line"></i> Competitor Standings</h3>
+                <div class="leaderboard-container" id="leaderboard-list">
+                    <!-- Dynamic leader boards loaded here -->
+                </div>
+
+                <!-- Earned badges lists -->
+                <h3 class="achievements-grid-title"><i class="fas fa-medal"></i> Accomplished Badges</h3>
+                <div class="achievements" id="achievements-list">
+                    <!-- Achievement elements loaded here -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bottom Unified Navigation Drawer -->
+    <nav class="bottom-nav">
+        <div class="bottom-nav-inner">
+            <button class="nav-item active" data-screen="screen-home">
+                <i class="fas fa-map"></i>
+                <span>Learn</span>
+            </button>
+            <button class="nav-item" data-screen="screen-games">
+                <i class="fas fa-gamepad"></i>
+                <span>Games</span>
+            </button>
+            <button class="nav-item" data-screen="screen-profile">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- App Module Entry -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

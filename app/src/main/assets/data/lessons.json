@@ -1,0 +1,188 @@
+[
+  {
+    "id": 1,
+    "title": "Hello Python",
+    "difficulty": "Beginner",
+    "category": "Variables",
+    "explanation": "Welcome to Python! In Python, we use the <code>print()</code> function to display information on the screen. Words and letters must be wrapped in quotes (e.g. <code>\"hello\"</code> or <code>'world'</code>).",
+    "question": "Use the print function to print \"Hello PyQuest\" to the terminal.",
+    "code_template": "# Type your code below\nprint()",
+    "correct_answer": "print(\"Hello PyQuest\")",
+    "hints": [
+      "Remember to type the word print in lowercase.",
+      "Wrap your text \"Hello PyQuest\" in double quotes inside the parentheses."
+    ],
+    "quiz": {
+      "question": "Which of the following is the correct way to output text in Python?",
+      "options": [
+        "print(\"Hello\")",
+        "console.log(\"Hello\")",
+        "echo \"Hello\"",
+        "System.out.println(\"Hello\")"
+      ],
+      "answer": 0
+    }
+  },
+  {
+    "id": 2,
+    "title": "Variables & Storage",
+    "difficulty": "Beginner",
+    "category": "Variables",
+    "explanation": "Variables are like boxes that hold data. You create a variable by typing its name, followed by an equals sign <code>=</code> and the value. For example, <code>age = 15</code>.",
+    "question": "Create a variable named <code>xp</code> and set its value to <code>120</code>.",
+    "code_template": "# Assign 120 to a variable named xp\n",
+    "correct_answer": "xp = 120",
+    "hints": [
+      "Start with the variable name xp, then use the assignment operator (=), and then the number 120."
+    ],
+    "quiz": {
+      "question": "What is the purpose of the '=' symbol in variable assignments?",
+      "options": [
+        "To check if two values are equal",
+        "To assign the value on the right to the variable on the left",
+        "To declare a constant value",
+        "To perform addition"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": 3,
+    "title": "Data Types",
+    "difficulty": "Beginner",
+    "category": "Variables",
+    "explanation": "Python automatically understands the type of data you use! Whole numbers are called Integers (e.g. <code>42</code>), decimals are Floats (e.g. <code>3.14</code>), and text elements are Strings (e.g. <code>\"Pythor\"</code>).",
+    "question": "Create a variable named <code>pi</code> and set it to the float value <code>3.14</code>.",
+    "code_template": "# Store the value of pi\n",
+    "correct_answer": "pi = 3.14",
+    "hints": [
+      "Type 'pi = 3.14' without any quotes, since it's a decimal number."
+    ],
+    "quiz": {
+      "question": "Which of the following is a float data type in Python?",
+      "options": [
+        "\"3.14\"",
+        "3",
+        "3.14",
+        "True"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": 4,
+    "title": "Making Decisions (If Statements)",
+    "difficulty": "Intermediate",
+    "category": "Conditionals",
+    "explanation": "We use <code>if</code> statements to run code ONLY when a condition is true. The condition ends with a colon <code>:</code> and the next line MUST be indented with 4 spaces! E.g.<br><pre>if coins > 10:\n    print(\"Rich!\")</pre>",
+    "question": "Write an if statement that checks if <code>score</code> is greater than <code>80</code>, then prints \"Winner!\".",
+    "code_template": "score = 95\n# Write your if statement below\n",
+    "correct_answer": "if score > 80:\n    print(\"Winner!\")",
+    "hints": [
+      "Don't forget the colon (:) at the end of the if line.",
+      "Ensure the print command is indented beneath your if condition."
+    ],
+    "quiz": {
+      "question": "What happens if you forget the colon (:) at the end of an 'if' statement?",
+      "options": [
+        "The code runs slower",
+        "Python throws a SyntaxError",
+        "The if statement is ignored",
+        "It prints a warning"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": 5,
+    "title": "Looping with While",
+    "difficulty": "Intermediate",
+    "category": "Loops",
+    "explanation": "A <code>while</code> loop keeps repeating code as long as a condition remains true. For example:<br><pre>while energy > 0:\n    energy = energy - 1</pre>",
+    "question": "Complete the loop to run as long as <code>count</code> is less than <code>3</code>. In the loop, increment <code>count</code> by 1.",
+    "code_template": "count = 0\nwhile count < 3:\n    ",
+    "correct_answer": "count = count + 1",
+    "hints": [
+      "Increment the count variable in the indented block using 'count = count + 1' or 'count += 1'."
+    ],
+    "quiz": {
+      "question": "What is an infinite loop?",
+      "options": [
+        "A loop that never starts",
+        "A loop whose condition is always True and never stops",
+        "A loop that prints numbers up to infinity",
+        "An optimized Python loop"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": 6,
+    "title": "Python Lists",
+    "difficulty": "Advanced",
+    "category": "Data Structures",
+    "explanation": "A <code>list</code> holds multiple items in a specific order, wrapped in square brackets <code>[]</code> and separated by commas. For example: <code>colors = [\"red\", \"green\"]</code>.",
+    "question": "Create a list named <code>skills</code> containing \"coding\" and \"gaming\".",
+    "code_template": "# Store your learning skills\n",
+    "correct_answer": "skills = [\"coding\", \"gaming\"]",
+    "hints": [
+      "Use square brackets and put quotes around each item in the list."
+    ],
+    "quiz": {
+      "question": "How do you access the very first element of a list named 'items' in Python?",
+      "options": [
+        "items[1]",
+        "items[0]",
+        "items.first()",
+        "items{0}"
+      ],
+      "answer": 1
+    }
+  },
+  {
+    "id": 7,
+    "title": "Defining Functions",
+    "difficulty": "Advanced",
+    "category": "Functions",
+    "explanation": "Functions are reusable blocks of code. We define them using <code>def</code>, followed by the function name, parentheses <code>()</code>, and a colon <code>:</code>.",
+    "question": "Define a function named <code>play</code> that prints \"Let's code\".",
+    "code_template": "# Define the function play\n",
+    "correct_answer": "def play():\n    print(\"Let's code\")",
+    "hints": [
+      "Start with 'def play():', then indent print(\"Let's code\") on the next line."
+    ],
+    "quiz": {
+      "question": "Which keyword is used in Python to start a function definition?",
+      "options": [
+        "function",
+        "func",
+        "def",
+        "define"
+      ],
+      "answer": 2
+    }
+  },
+  {
+    "id": 8,
+    "title": "Dictionaries",
+    "difficulty": "Advanced",
+    "category": "Data Structures",
+    "explanation": "Dictionaries store data as key-value pairs inside curly braces <code>{}</code>. For example: <code>player = {\"name\": \"Pythor\", \"xp\": 90}</code>.",
+    "question": "Create a dictionary named <code>hero</code> with key \"level\" mapped to 10.",
+    "code_template": "# Represent your hero level\n",
+    "correct_answer": "hero = {\"level\": 10}",
+    "hints": [
+      "Use curly braces, put \"level\" in quotes, then a colon, and then the integer 10."
+    ],
+    "quiz": {
+      "question": "Which brackets are used to declare a dictionary in Python?",
+      "options": [
+        "Square brackets: []",
+        "Parentheses: ()",
+        "Curly braces: {}",
+        "Angle brackets: <>"
+      ],
+      "answer": 2
+    }
+  }
+]
